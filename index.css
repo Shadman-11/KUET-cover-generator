@@ -1,0 +1,9 @@
+@import "tailwindcss";
+html { scroll-behavior: smooth; }
+@media print {
+  body * { visibility: hidden; }
+  #cover, #cover * { visibility: visible; }
+  #cover { position: fixed; left: 0; top: 0; }
+  .scaler { transform: none !important; }
+  @page { size: A4; margin: 0; }
+}
